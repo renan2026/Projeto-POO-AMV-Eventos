@@ -10,3 +10,6 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Banco de dados local (criado ao executar o sistema)
+*.db
