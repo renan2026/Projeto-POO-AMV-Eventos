@@ -155,9 +155,9 @@ São 6 testes, que conferem as validações, as mudanças de status e a gravaç�
 
 | Integrante | Responsabilidade |
 |---|---|
-| **João** | Classes, banco de dados e testes; na interface, a aba Eventos e a ligação com o banco (revisado por toda a equipe) |
+| **João** | Classes, banco de dados e testes; na interface, a ligação da tela com o banco (revisado por toda a equipe) |
 | **David** | Diagrama de classes; na interface, a janela principal e as abas Motoristas, Veículos e Materiais (revisado por toda a equipe) |
-| **Renan** | Relatório e documentação do repositório |
+| **Renan** | Relatório e documentação do repositório; na interface, a aba Eventos |
 
 O repositório foi construído em conjunto pelos três integrantes.
 
